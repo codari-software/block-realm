@@ -1,0 +1,15 @@
+# Configuração do Banco de Dados
+database:
+  host: "localhost"
+  port: 3306
+  database: "blockrealm"
+  username: "root"
+  password: ""
+  pool-size: 10
+
+# Links Úteis
+links:
+  site: "www.blockrealm.com.br"
+  loja: "www.loja.blockrealm.com.br"
+  discord: "discord.gg/DkdYfF8vgY"
+

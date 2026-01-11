@@ -1,0 +1,17 @@
+name: Lobby
+version: 1.0
+main: com.blockrealm.lobby.LobbyPlugin
+description: Um plugin simples de Lobby
+depend: [Utilities]
+commands:
+  fly:
+    description: Ativa ou desativa o voo.
+  chatclear:
+    description: Limpa o chat.
+    aliases: [cc]
+  setlobby:
+    description: Define o ponto de spawn do lobby.
+    aliases: [setspawn]
+  music:
+    description: Controlar a musica do lobby
+    aliases: [dj]

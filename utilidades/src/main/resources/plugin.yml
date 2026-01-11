@@ -1,0 +1,43 @@
+name: Utilities
+version: 1.0
+main: com.blockrealm.utilities.UtilitiesPlugin
+description: Utilities plugin for Block Realm
+author: BlockRealm
+commands:
+  gm:
+    description: Change gamemode
+    usage: /gm <0/1/2/3> [player]
+    aliases: [gamemode]
+  tp:
+    description: Teleport to player
+    usage: /tp <player> [player]
+  tell:
+    description: Private message
+    usage: /tell <player> <message>
+    aliases: [t, msg, w]
+  r:
+    description: Reply to private message
+    usage: /r <message>
+  vanish:
+    description: Vanish capabilities
+    usage: /vanish
+    aliases: [v]
+  group:
+    description: Manage groups
+    usage: /group
+    aliases: [setrank, cargo, setgroup]
+  clan:
+    description: Clan system
+    usage: /clan
+  amigos:
+    description: Friends system
+    usage: /amigos
+    aliases: [friend, friends, f]
+  party:
+    description: Party system
+    usage: /party
+    aliases: [p]
+  pc:
+    description: Party chat
+    usage: /pc <message>
+    aliases: [pchat]
